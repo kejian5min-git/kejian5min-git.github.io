@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="PMP Study：开源、苏格拉底式 PMP 备考框架。每次一道题，先思考，再讨论。">
+<title>PMP 智能备考 · PMP Study | JJDD</title>
+<style>
+:root{--ink:#33483f;--muted:#64766c;--line:#dce6dc;--paper:#faf9f3;--accent:#375b47}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:3px solid #375b47;outline-offset:5px}header,main,footer{max-width:900px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line)}header a{text-decoration:none}.brand{font-weight:750}main{padding-top:48px;padding-bottom:40px}h1{font-size:clamp(2rem,6vw,3rem);line-height:1.25;margin:12px 0}h2{font-size:1.4rem;margin:0 0 12px}.eyebrow{color:var(--muted);font-size:.9rem;letter-spacing:.1em}.lead{font-size:1.15rem;max-width:700px}.muted{color:var(--muted)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 40px}.button{display:inline-block;padding:12px 18px;border-radius:12px;border:1px solid var(--accent);text-decoration:none;font-weight:650}.primary{background:var(--accent);color:white}section{background:white;border:1px solid var(--line);border-radius:18px;padding:28px;margin:24px 0}li+li{margin-top:10px}blockquote{margin:20px 0 0;padding:18px;border-left:4px solid var(--accent);background:#eff4eb;white-space:pre-wrap;overflow-wrap:anywhere}code{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}@media(max-width:540px){header,main,footer{padding:20px}section{padding:20px}.actions{flex-direction:column}.button{text-align:center}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">JJDD · 简简单单</a><nav aria-label="页面导航"><a href="ai.html">AI 探索</a> · <a href="index.html">首页</a></nav></header>
+<main>
+<div class="eyebrow" lang="en">PMP STUDY · OPEN-SOURCE FRAMEWORK</div>
+<h1>先思考，再找到答案。</h1>
+<p class="lead">用 AI 和苏格拉底式提问准备 PMP：每次一道题，发现知识盲点，理解推理过程，再通过复习巩固。</p>
+<p lang="en" class="muted">Learn through questions, explain your thinking, and build lasting understanding.</p>
+<div class="actions"><a class="button primary" href="https://github.com/kejian5min-git/PMP-Study">打开公开学习框架 · Open framework</a><a class="button" href="#start">使用方法 · How to start</a></div>
+<section>
+<h2>这个工具如何帮助你？</h2>
+<ul><li>每次一道原创考试风格题目；按需追问思路，再解释选项。</li><li>英文题目，必要时使用中文解释，并结合实际项目例子。</li><li>记录知识盲点、错误根因、间隔复习和有证据支持的掌握程度。</li><li>支持预测型、敏捷与混合方法；根据考试日期核对适用的 PMI 考试内容大纲。</li></ul>
+<p class="muted">这是供 AI 助手使用的开源教学框架。此网页提供入口和使用指南；网页本身不会运行 AI 导师，也不收集或保存学习记录。使用时需要自己的 AI 助手。</p>
+</section>
+<section id="start">
+<h2>开始使用 · Get started</h2>
+<ol><li>打开 <a href="https://github.com/kejian5min-git/PMP-Study">PMP-Study 公开仓库</a>，阅读 README；下载或克隆框架。</li><li>在自己的电脑创建独立的私人学习目录，或创建私有 GitHub 仓库。复制 <code>AGENTS.md</code> 和 <code>templates/</code>。</li><li>让 AI 助手按模板初始化进度、备考状态、错题和会话记录。只记录真实情况，不预设掌握分数。</li><li>打开私人学习目录，将下面的提示交给 AI 助手。每次恢复学习时，先读取现有记录和到期复习。</li></ol>
+<blockquote lang="en">Read AGENTS.md and my existing study records. If this is a new workspace, help me initialize private records from the public templates without inventing personal information or study results. Confirm my available study time, then ask one original PMP-style question at a time using the official PMI Exam Content Outline applicable to my exam date. Use Socratic teaching and Chinese explanations when helpful. At the end, update my records from actual evidence. Ask for my approval before committing or pushing any changes.</blockquote>
+<p>结束时可说：<span lang="en">“End today's study session. Summarize my progress and update my learning records.”</span></p>
+</section>
+<section>
+<h2>隐私与公开内容 · Privacy</h2>
+<p>公开的是教学规则与空白模板。个人申请、证书、答案、错题、会话和学习进度应保存在你自己的私人目录或私有仓库。不要将个人记录提交到公开框架或此网站。</p>
+<p lang="en">Returning learner? Open your own private workspace in your AI assistant and ask it to read your tracker and latest session before continuing. This public page does not connect to private study repositories.</p>
+</section>
+<section>
+<h2>参考与边界 · References</h2>
+<p>以适用于你考试日期的 <a href="https://www.pmi.org/certifications/project-management-pmp">PMI 官方信息</a>及 <a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">2026 PMP 考试内容大纲</a>为准；预约考试时再次核对版本。</p>
+<p class="muted">独立教育项目，与 PMI 无隶属或背书关系。AI 生成的练习题不是 PMI 真题，解释可能有误，应按需核实。公开框架采用 MIT 许可证。</p>
+</section>
+</main><footer>JJDD · 简简单单 · <a href="https://github.com/kejian5min-git/PMP-Study">公开源码与模板</a></footer>
+</body></html>
